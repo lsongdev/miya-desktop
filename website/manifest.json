@@ -1,0 +1,19 @@
+{
+  "name": "Miya Desktop",
+  "short_name": "Miya",
+  "description": "A native workspace for AI agents, tools, skills, and remote channels.",
+  "id": ".",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f6f8fc",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "appicon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities", "developer"]
+}

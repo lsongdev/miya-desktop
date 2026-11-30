@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miya Desktop - A native workspace for AI agents</title>
+  <meta name="description" content="Miya Desktop is an ACP-native desktop workspace for AI agents, local runtimes, MCP tools, skills, and remote channels.">
+  <meta name="author" content="Lsong">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Miya Desktop">
+  <meta property="og:description" content="A native workspace for AI agents, tools, and remote channels.">
+  <meta property="og:image" content="appicon.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@lsongdev">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="appicon.png">
+  <link rel="apple-touch-icon" href="appicon.png">
+  <link rel="stylesheet" href="index.css">
+  <script type="module" src="index.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-container header-inner">
+      <a class="brand" href="#top" aria-label="Miya Desktop home">
+        <img src="appicon.png" width="36" height="36" alt="">
+        <span>Miya Desktop</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#workflow">Workflow</a>
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/lsongdev/miya-desktop">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="site-container hero-content">
+        <p class="eyebrow">ACP-native desktop client</p>
+        <h1 id="hero-title">Miya Desktop</h1>
+        <p class="hero-summary">One quiet workspace for built-in Miya profiles, external ACP agents, MCP tools, skills, and the conversations that connect them.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" id="primary-download" href="https://github.com/lsongdev/miya-desktop/releases">Browse downloads</a>
+          <a class="button button-secondary" href="https://github.com/lsongdev/miya-desktop">View source</a>
+        </div>
+        <ul class="release-facts" aria-label="Availability">
+          <li><strong id="release-version">26.7.20</strong> latest prerelease</li>
+          <li>macOS and Windows</li>
+          <li>Open source</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="intro section" aria-labelledby="intro-title">
+      <div class="site-container intro-grid">
+        <div>
+          <p class="section-index">01 / A clearer agent workspace</p>
+          <h2 id="intro-title">More than a chat window</h2>
+        </div>
+        <p class="section-lead">Miya keeps sessions, agents, models, tools, and live activity in one native client. You can follow the useful details when you need them, without turning every conversation into a debug console.</p>
+      </div>
+    </section>
+
+    <section class="workflow section" id="workflow" aria-labelledby="workflow-title">
+      <div class="site-container">
+        <div class="section-heading">
+          <div>
+            <p class="section-index">02 / Workflow</p>
+            <h2 id="workflow-title">From provider to useful work</h2>
+          </div>
+          <p>Configure once, then move naturally between conversations and agents.</p>
+        </div>
+        <ol class="workflow-list">
+          <li><span class="step-number">01</span><div><h3>Connect your model</h3><p>Add an OpenAI-compatible or Anthropic provider, choose a model, and create a profile.</p></div></li>
+          <li><span class="step-number">02</span><div><h3>Choose an agent</h3><p>Use the embedded Miya runtime or connect an external ACP endpoint such as OpenCode.</p></div></li>
+          <li><span class="step-number">03</span><div><h3>Watch work unfold</h3><p>See streaming messages, tool calls, plans, files, usage, and progress in a single timeline.</p></div></li>
+          <li><span class="step-number">04</span><div><h3>Extend when needed</h3><p>Install skills, connect MCP servers, or bridge remote chat channels to the same agents.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="features section" id="features" aria-labelledby="features-title">
+      <div class="site-container">
+        <div class="section-heading">
+          <div>
+            <p class="section-index">03 / Capabilities</p>
+            <h2 id="features-title">Built around open boundaries</h2>
+          </div>
+          <p>Miya owns the desktop experience while ACP keeps the agent boundary portable.</p>
+        </div>
+        <div class="feature-grid">
+          <article><p class="feature-label">ACP</p><h3>Multiple agents, one session list</h3><p>Built-in profiles and external ACP agents share the same navigation and conversation model.</p></article>
+          <article><p class="feature-label">Streaming</p><h3>Readable live activity</h3><p>Messages arrive fluidly while thoughts, tool calls, plans, files, and stop reasons keep their structure.</p></article>
+          <article><p class="feature-label">Tools</p><h3>MCP and skills</h3><p>Connect supported MCP servers and install reusable skills from dedicated marketplace views.</p></article>
+          <article><p class="feature-label">Channels</p><h3>Agents beyond the desktop</h3><p>Bridge Telegram, WeChat, Feishu, and other channels to a selected agent through Miya Channels.</p></article>
+          <article><p class="feature-label">Local</p><h3>Your configuration, on your machine</h3><p>Profiles, providers, skills, sessions, workspaces, and logs stay in the local Miya runtime directory.</p></article>
+          <article><p class="feature-label">Native</p><h3>A focused desktop shell</h3><p>Go and Wails provide a compact native application for macOS and Windows without a browser tab to manage.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="download section" id="download" aria-labelledby="download-title">
+      <div class="site-container">
+        <div class="download-heading">
+          <div><p class="section-index">04 / Download</p><h2 id="download-title">Bring Miya to your desktop</h2></div>
+          <p id="release-note">Current prerelease: 26.7.20, published July 20, 2026.</p>
+        </div>
+        <div class="download-list">
+          <article data-platform-card="mac"><div><p class="platform-name">macOS</p><h3>Apple silicon</h3><p>Native arm64 build for Apple silicon Macs.</p></div><a class="button button-download" data-asset-suffix="-darwin-arm64.zip" href="https://github.com/lsongdev/miya-desktop/releases">Download arm64 <span data-asset-size></span></a></article>
+          <article data-platform-card="mac"><div><p class="platform-name">macOS</p><h3>Universal</h3><p>Compatible package for Intel and Apple silicon Macs.</p></div><a class="button button-download" data-asset-suffix="-darwin-universal.zip" href="https://github.com/lsongdev/miya-desktop/releases">Download universal <span data-asset-size></span></a></article>
+          <article data-platform-card="windows"><div><p class="platform-name">Windows</p><h3>64-bit</h3><p>Windows amd64 executable packaged as a zip archive.</p></div><a class="button button-download" data-asset-suffix="-windows-amd64.zip" href="https://github.com/lsongdev/miya-desktop/releases">Download Windows <span data-asset-size></span></a></article>
+        </div>
+        <div class="download-meta">
+          <p>Downloads are prerelease builds published through GitHub Actions. Review the release notes before updating.</p>
+          <p><a id="checksum-link" href="https://github.com/lsongdev/miya-desktop/releases">Verify SHA256 checksums</a> or <a id="all-releases-link" href="https://github.com/lsongdev/miya-desktop/releases">view all releases</a>.</p>
+        </div>
+        <noscript><p>JavaScript is disabled. The download links above open GitHub Releases, where you can choose the newest package for your platform.</p></noscript>
+      </div>
+    </section>
+
+    <section class="open-source section" aria-labelledby="source-title">
+      <div class="site-container source-grid">
+        <div><p class="section-index">05 / Open source</p><h2 id="source-title">Inspect every layer</h2></div>
+        <div>
+          <p>Miya Desktop is one part of a small, composable system. The desktop client, agent runtime, and channel gateway can be explored independently.</p>
+          <ul class="repo-list">
+            <li><a href="https://github.com/lsongdev/miya-desktop">miya-desktop</a> - native ACP client and settings UI</li>
+            <li><a href="https://github.com/lsongdev/miya-agents">miya-agents</a> - agent runtime, sessions, tools, MCP, and skills</li>
+            <li><a href="https://github.com/lsongdev/miya-channels">miya-channels</a> - remote chat channel gateway</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-container footer-inner">
+      <p><strong>Miya Desktop</strong><br>A project by <a href="https://lsong.org">Lsong</a>.</p>
+      <nav aria-label="Footer navigation"><a href="https://github.com/lsongdev/miya-desktop/issues">Issues</a><a href="https://github.com/lsongdev/miya-desktop/releases">Releases</a><a href="mailto:hi@lsong.org">Contact</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
