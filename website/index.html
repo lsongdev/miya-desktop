@@ -16,7 +16,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/png" href="appicon.png">
   <link rel="apple-touch-icon" href="appicon.png">
-  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="index.css?v=2">
   <script type="module" src="index.js"></script>
 </head>
 <body>
@@ -39,25 +39,27 @@
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="site-container hero-content">
-        <p class="eyebrow">ACP-native desktop client</p>
-        <h1 id="hero-title">Miya Desktop</h1>
-        <p class="hero-summary">One quiet workspace for built-in Miya profiles, external ACP agents, MCP tools, skills, and the conversations that connect them.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" id="primary-download" href="https://github.com/lsongdev/miya-desktop/releases">Browse downloads</a>
-          <a class="button button-secondary" href="https://github.com/lsongdev/miya-desktop">View source</a>
+        <div class="hero-copy">
+          <p class="eyebrow">ACP-native desktop client</p>
+          <h1 id="hero-title">Miya Desktop</h1>
+          <p class="hero-summary">One quiet workspace for built-in Miya profiles, external ACP agents, MCP tools, skills, and the conversations that connect them.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" id="primary-download" href="https://github.com/lsongdev/miya-desktop/releases">Browse downloads</a>
+            <a class="button button-secondary" href="https://github.com/lsongdev/miya-desktop">View source</a>
+          </div>
+          <ul class="release-facts" aria-label="Availability">
+            <li><strong id="release-version">26.7.20</strong> latest prerelease</li>
+            <li>macOS and Windows</li>
+            <li>Open source</li>
+          </ul>
         </div>
-        <ul class="release-facts" aria-label="Availability">
-          <li><strong id="release-version">26.7.20</strong> latest prerelease</li>
-          <li>macOS and Windows</li>
-          <li>Open source</li>
-        </ul>
+        <img class="hero-poster" src="miya-desktop-poster.webp" width="960" height="960" alt="" fetchpriority="high">
       </div>
     </section>
 
     <section class="intro section" aria-labelledby="intro-title">
       <div class="site-container intro-grid">
         <div>
-          <p class="section-index">01 / A clearer agent workspace</p>
           <h2 id="intro-title">More than a chat window</h2>
         </div>
         <p class="section-lead">Miya keeps sessions, agents, models, tools, and live activity in one native client. You can follow the useful details when you need them, without turning every conversation into a debug console.</p>
@@ -68,7 +70,6 @@
       <div class="site-container">
         <div class="section-heading">
           <div>
-            <p class="section-index">02 / Workflow</p>
             <h2 id="workflow-title">From provider to useful work</h2>
           </div>
           <p>Configure once, then move naturally between conversations and agents.</p>
@@ -86,7 +87,6 @@
       <div class="site-container">
         <div class="section-heading">
           <div>
-            <p class="section-index">03 / Capabilities</p>
             <h2 id="features-title">Built around open boundaries</h2>
           </div>
           <p>Miya owns the desktop experience while ACP keeps the agent boundary portable.</p>
@@ -97,7 +97,7 @@
           <article><p class="feature-label">Tools</p><h3>MCP and skills</h3><p>Connect supported MCP servers and install reusable skills from dedicated marketplace views.</p></article>
           <article><p class="feature-label">Channels</p><h3>Agents beyond the desktop</h3><p>Bridge Telegram, WeChat, Feishu, and other channels to a selected agent through Miya Channels.</p></article>
           <article><p class="feature-label">Local</p><h3>Your configuration, on your machine</h3><p>Profiles, providers, skills, sessions, workspaces, and logs stay in the local Miya runtime directory.</p></article>
-          <article><p class="feature-label">Native</p><h3>A focused desktop shell</h3><p>Go and Wails provide a compact native application for macOS and Windows without a browser tab to manage.</p></article>
+          <article><p class="feature-label">Native</p><h3>A focused desktop shell</h3><p>Miya uses the MyGo native UI toolkit to run as a desktop application on macOS and Windows.</p></article>
         </div>
       </div>
     </section>
@@ -105,7 +105,7 @@
     <section class="download section" id="download" aria-labelledby="download-title">
       <div class="site-container">
         <div class="download-heading">
-          <div><p class="section-index">04 / Download</p><h2 id="download-title">Bring Miya to your desktop</h2></div>
+          <div><h2 id="download-title">Bring Miya to your desktop</h2></div>
           <p id="release-note">Current prerelease: 26.7.20, published July 20, 2026.</p>
         </div>
         <div class="download-list">
@@ -123,7 +123,7 @@
 
     <section class="open-source section" aria-labelledby="source-title">
       <div class="site-container source-grid">
-        <div><p class="section-index">05 / Open source</p><h2 id="source-title">Inspect every layer</h2></div>
+        <div><h2 id="source-title">Inspect every layer</h2></div>
         <div>
           <p>Miya Desktop is one part of a small, composable system. The desktop client, agent runtime, and channel gateway can be explored independently.</p>
           <ul class="repo-list">
